@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Instasports</string>
+    <string name="featured_stories">Featured Stories</string>
+    <string name="latest_news">Latest Sports News</string>
+    <string name="filter_category">Filter by sport category</string>
+    <string name="all_categories">All categories</string>
+    <string name="home">Home</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="bookmarks_empty">No bookmarked stories yet.</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="bookmarked">Bookmarked</string>
+    <string name="related_stories">Related Stories</string>
+    <string name="story_image">Story image</string>
+    <string name="category_label">Category: %1$s</string>
+</resources>
